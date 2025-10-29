@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cikly", "Cikly\Cikly.csproj", "{8EAC03D7-F5D7-4608-A369-BB868DF5C166}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EAC03D7-F5D7-4608-A369-BB868DF5C166}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EAC03D7-F5D7-4608-A369-BB868DF5C166}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EAC03D7-F5D7-4608-A369-BB868DF5C166}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EAC03D7-F5D7-4608-A369-BB868DF5C166}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D75B2C1A-3D40-4421-8182-F309AD54E7E6}
+	EndGlobalSection
+EndGlobal
